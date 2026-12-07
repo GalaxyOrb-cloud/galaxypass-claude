@@ -1,0 +1,11 @@
+{
+  "name": "galaxypass",
+  "owner": { "name": "GalaxyOrb", "url": "https://galaxyorb.cloud" },
+  "plugins": [
+    {
+      "name": "galaxypass",
+      "source": "./",
+      "description": "Let Claude use the SSH keys, API keys, database logins and .env files you keep in a GalaxyPass vault for Claude."
+    }
+  ]
+}

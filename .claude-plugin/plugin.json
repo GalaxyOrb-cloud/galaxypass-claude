@@ -1,0 +1,9 @@
+{
+  "name": "galaxypass",
+  "version": "0.1.0",
+  "description": "Let Claude use the SSH keys, API keys, database logins and .env files you keep in a GalaxyPass vault for Claude. Values stay out of the chat; you choose what Claude gets.",
+  "author": { "name": "GalaxyOrb", "url": "https://galaxyorb.cloud" },
+  "repository": "https://github.com/GalaxyOrb-cloud/galaxypass-claude",
+  "homepage": "https://pass.galaxyorb.cloud",
+  "keywords": ["secrets", "ssh", "api keys", "env", "password manager"]
+}
