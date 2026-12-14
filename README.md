@@ -39,6 +39,7 @@ Be clear about this before you share anything:
 - **Saving reads files.** If you allowed saving, `save_secret` reads the files Claude points it at, with your user's permissions, and stores them in your vault for Claude. It only adds new secrets; it never changes or deletes one.
 - **Key files go to commands as files.** `run_with_secrets` writes a key file or SSH private key to a temporary file only your user can read, and deletes it when the command ends.
 - **You see what it did.** Each use is recorded, encrypted so only you can read it, under GalaxyPass → AI & machines. You can pause or remove the connection there at any time.
+- **Post-quantum handover.** The vault keys and sign-in tokens the plugin receives, and the records it writes for you, are sealed with ML-KEM-1024 (the NIST post-quantum standard) together with X25519, so a recording of them can't be opened later by a quantum computer that breaks only the classic part. Plugin 0.2.0 or newer is needed; older versions can no longer connect.
 
 Your sign-in and the connection's key are stored in `~/.config/galaxypass` (only your user can read them). `sign_out` removes the connection and deletes them.
 
